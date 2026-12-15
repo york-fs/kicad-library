@@ -1,0 +1,231 @@
+(footprint "MolexMicrofitPlus1x2-2165711002"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Molex Micro-Fit+ vertical header, through hole, 3.00 mm pitch, 1x2, with PCB locating peg (Molex 2165711002). Pads/peg from SnapEDA, cross-checked against TraceParts STEP.")
+	(tags "Molex Micro-Fit+ 2165711002 216571 3.0mm vertical")
+	(property "Reference" "REF**"
+		(at -1.5 -4.6 0)
+		(layer "F.SilkS")
+		(uuid "b23404d3-06c8-42f3-8184-ef3c2e1aada5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MolexMicrofitPlus1x2-2165711002"
+		(at -1.5 3.2 0)
+		(layer "F.Fab")
+		(uuid "61c80a87-729d-4fb1-b046-3232e903ee53")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/2165711002"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "51c767fe-a991-4914-b49b-946e0d70c140")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Molex Micro-Fit+ 1x2 vertical THT header with peg"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "655dbcc2-bbed-435c-9c68-c012e746631b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -5.04 -3.52)
+		(end 2.04 -3.52)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7c6ce0bf-2f88-4aac-ab9d-624182b63f26")
+	)
+	(fp_line
+		(start 2.04 -3.52)
+		(end 2.04 2.05)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b966f8e0-68e1-4607-83ed-8675de9af796")
+	)
+	(fp_line
+		(start 2.04 2.05)
+		(end -5.04 2.05)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "23c750e7-0d34-426b-b520-5a4c0f068746")
+	)
+	(fp_line
+		(start -5.04 2.05)
+		(end -5.04 -3.52)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "38c3b49b-fa6f-4636-be65-79ecda358329")
+	)
+	(fp_line
+		(start 2.5 -0.6)
+		(end 2.5 0.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fe68590d-ce2e-4c3c-9787-6a8366a2c814")
+	)
+	(fp_line
+		(start -4.92 -3.4)
+		(end 1.92 -3.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "92b44270-8118-499b-97e2-77097751b0c0")
+	)
+	(fp_line
+		(start 1.92 -3.4)
+		(end 1.92 1.93)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e3c7d4e9-2e30-4ceb-be05-5bacd286e9de")
+	)
+	(fp_line
+		(start 1.92 1.93)
+		(end -4.92 1.93)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5578325b-5560-4c80-831f-cf048c340238")
+	)
+	(fp_line
+		(start -4.92 1.93)
+		(end -4.92 -3.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b4c2e339-7158-41a6-ba9a-ce9c343e1ca0")
+	)
+	(fp_line
+		(start -5.42 -3.9)
+		(end 2.42 -3.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "db38b2df-ae5f-454e-bfce-3edca069e32b")
+	)
+	(fp_line
+		(start 2.42 -3.9)
+		(end 2.42 2.43)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "557e57c4-2c91-496b-8123-c528e4c4d1c8")
+	)
+	(fp_line
+		(start 2.42 2.43)
+		(end -5.42 2.43)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2ec3350e-269b-462b-8e99-0cc486fd62ca")
+	)
+	(fp_line
+		(start -5.42 2.43)
+		(end -5.42 -3.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "45ba9d5e-383a-4fc1-9558-5bc1b9fed18f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -1.5 -0.7 0)
+		(layer "F.Fab")
+		(uuid "a7a62419-3a1a-43d7-ad98-66d924675496")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 1.07)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ffce54cc-ba1c-4060-b5e4-18097db47a11")
+	)
+	(pad "2" thru_hole circle
+		(at -3 0)
+		(size 1.6 1.6)
+		(drill 1.07)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1717febf-d0fd-48a9-a131-91013ca4af31")
+	)
+	(pad "" np_thru_hole circle
+		(at -4.275 -0.98)
+		(size 1.07 1.07)
+		(drill 1.07)
+		(layers "*.Cu" "*.Mask")
+		(uuid "45ff72ad-32d6-4bd9-900a-9518a0b7ebd0")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/kicad-library/models/2165711002.stp"
+		(offset
+			(xyz -1.5 -1.93 9.91)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 0 0)
+		)
+	)
+)
